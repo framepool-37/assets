@@ -1,0 +1,6 @@
+# 只保留运行时素材；源 PNG 与历史快照不入库
+out/
+projects/edina-dawn/portraits/*/standee/*.png
+projects/edina-dawn/portraits/*/standee/thumbs/
+_archive-snapshot/
+_history/

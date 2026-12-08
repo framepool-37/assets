@@ -1,13 +1,14 @@
-# v1.2.17 角色卡交付
+# v1.2.18 角色卡交付
 
-- 导入 `v1.2.17/rolecard.png`；JSON 为备用，HTML 只预览。
-- 在 SillyTavern 启用本卡的酒馆助手脚本和角色局部正则，再开独立新聊天。开局前检查卡的系统提示词和历史后指令完整。
-- 此版本只更换角色卡图床地址，原有 CG 与变量逻辑不变。
+- 导入 [rolecard.png](v1.2.18/rolecard.png)。[JSON](v1.2.18/rolecard.json) 为备用，[HTML](v1.2.18/preview.html) 仅供预览。
+- 在 SillyTavern 启用本卡的酒馆助手脚本与角色局部正则，再开独立新聊天。
+- 【已完成】归入状态栏顶部任务导航；桌面任务、判定、大事件、战斗卡和变量日志随正文栏宽度调整。CG 保留比例，窄屏未做专项适配。
+- [上一版 v1.2.17](v1.2.17/) 保留原样。
 
 ## SHA-256
 
 | 文件 | SHA-256 |
 | --- | --- |
-| v1.2.17/rolecard.json | 76c68f80563d612f15478b08962885bc864ec3cd4361fa747b7009d18f7320ba |
-| v1.2.17/rolecard.png | 82ef0defa0901bbdfefb61cf9a948a3830a15d014b4d4bea59421ebe8f7eba24 |
-| v1.2.17/preview.html | 1e9c6817e822d25a9a7881b3cd3728244af727e124719762b6a8f680c4202c25 |
+| v1.2.18/rolecard.json | 2e77a03bd2e9c945db0cf0afb6bd2a7ea0179505f0455aed94a0a523c0fba3fa |
+| v1.2.18/rolecard.png | 451b0dd8eaf64336225e7e17be4c94721d5958abc28642a43d82d54a0fac962b |
+| v1.2.18/preview.html | f78e767dfcf5aa558d87aa4310595ddcfab47561230068836bb7086b3eea168d |
